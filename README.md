@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm Zephyr Easton 👋
 
 <!--
 **z-east/z-east** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+I'm a first-year undergraduate student at [South China University of Technology](https://en.wikipedia.org/wiki/South_China_University_of_Technology) (SCUT), majoring in Software Engineering.
+
+My interests lie in artificial intelligence, with a particular focus on LLMs and embodied AI. Currently, I'm exploring deep learning through textbooks.
